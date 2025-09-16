@@ -21,18 +21,18 @@
 
 ## 📫 Connect with Me
 <p>
-  <a href="mailto:akshatroli176@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/roli-dwivedi-3691b5283/)" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shambhavibisht1410@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/shambhavi-bisht-b922a5333/)" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Roli-Dwivedi&show_icons=true&theme=dracula" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shambhavi1410&show_icons=true&theme=dracula" alt="GitHub Stats" />
 </p>
 
 ## 🏆 Top Languages
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roli-Dwivedi&layout=compact&theme=dracula" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shambhavi1410&layout=compact&theme=dracula" alt="Top Languages" />
 </p>
 
 ## 💕Thank you for reading my GitHub profile, here a game for you...enjoy🤗 
